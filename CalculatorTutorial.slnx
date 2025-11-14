@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CalculatorTutorial/CalculatorTutorial.vcxproj" />
+  <Project Path="CalculatorTutorial/CalculatorTutorial.vcxproj" Id="d2de6fd0-14c1-4cd9-9601-4708421fb0e1" />
 </Solution>
